@@ -48,6 +48,20 @@ Disco: unos 20 GB de almacenamiento en `/kaggle/working` (lo que no guardes se p
 - **Playbook (construir desde cero):** todavía no existe `PLAYBOOK.md`. Solo haría falta si alguien quisiera montar el medidor desde cero; por ahora, `verifica.py` ya sirve de guía paso a paso. **Pendiente.**
 - **Kit (repositorio funcional):** este repositorio, con la petición, el medidor, el ejemplo y las pruebas.
 
+## Qué incluye el kit
+
+Este kit te ayuda a saber si puedes ejecutar una tarea exigente en Kaggle gratis, en qué máquina y cómo medir los recursos de tu sesión antes de confiar en las cifras. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Solicitud lista para usar en tu IA (en portugués)](PROMPT.md)**: le pide a la IA que te diga si puedes ejecutar la tarea en Kaggle gratis, en qué máquina y con qué límites, y que prepare una guía de 5 pasos.
+- **[Medidor de la máquina](verifica.py)**: muestra la memoria, los núcleos, el espacio en disco y las tarjetas de video, e indica qué tipo de máquina parece ser. Usa Python y todavía falta probarlo en un notebook de Kaggle.
+
+**Qué más incluye**
+
+- **[Ejemplo completado (en portugués)](exemplos/preenchido.md)**: muestra una solicitud ya completada para transcribir 6 horas de audio y una respuesta de ejemplo escrita a mano.
+- **[Pruebas del medidor](tests/test_verifica.py)**: comprueba con 9 pruebas en Python si el medidor lee los datos y reconoce el tipo de máquina en casos simulados.
+
 ---
 
 ## Instalación técnica

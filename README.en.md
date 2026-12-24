@@ -48,6 +48,20 @@ Disk space: about 20 GB in `/kaggle/working` (anything you don't save disappears
 - **Playbook (build it from scratch):** there is no `PLAYBOOK.md` yet. You'd only need it to build the script from scratch. For now, `verifica.py` shows the steps. **Missing.**
 - **Kit (working repository):** this repository, with the prompt, the script, the example, and the tests.
 
+## What’s in the kit
+
+This kit helps you figure out whether your demanding task can run for free on Kaggle, which machine can handle it, and how to check what your session actually has before relying on the numbers. Here’s what you get:
+
+**The main pieces**
+
+- **[Ready-to-use prompt for your AI (in Portuguese)](PROMPT.md)**: asks your AI whether your task can run for free on Kaggle, which machine to use, what limits apply, and what five steps to follow.
+- **[Hardware checker](verifica.py)**: shows memory, cores, disk space, and graphics cards, and suggests the most likely machine type. It uses Python and has yet to be tested on Kaggle.
+
+**Also included**
+
+- **[Completed example (in Portuguese)](exemplos/preenchido.md)**: shows a completed prompt for transcribing six hours of audio and a sample response written by hand.
+- **[Hardware checker tests](tests/test_verifica.py)**: uses nine Python tests to verify that the checker reads the data and identifies the machine type in simulated scenarios.
+
 ---
 
 ## Technical installation
