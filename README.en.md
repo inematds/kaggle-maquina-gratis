@@ -48,6 +48,14 @@ Disk space: about 20 GB in `/kaggle/working` (anything you don't save disappears
 - **Playbook (build it from scratch):** there is no `PLAYBOOK.md` yet. You'd only need it to build the script from scratch. For now, `verifica.py` shows the steps. **Missing.**
 - **Kit (working repository):** this repository, with the prompt, the script, the example, and the tests.
 
+## How much it costs
+
+The guide and the kit are free. All you need is an AI chat, and the prompt counts toward the limit of the plan you already use. Kaggle has free access, with a weekly quota for GPU and TPU. The kit doesn't charge anything for usage.
+
+- **🧠 AI:** Reads your task and tells you whether it fits on free Kaggle, on which machine, and with what limits. Counts toward your AI plan's limit.
+- **⚙️ Software, no AI:** The checker shows memory, cores, disk space, and graphics cards. It uses only Python, with no internet access and no AI usage.
+- **🔌 External service:** The kit doesn't call any API. You use the Kaggle site, free and with a quota: about 30 h of GPU and 20 h of TPU per week (secondary sources, December 10, 2026).
+
 ## What’s in the kit
 
 This kit helps you figure out whether your demanding task can run for free on Kaggle, which machine can handle it, and how to check what your session actually has before relying on the numbers. Here’s what you get:

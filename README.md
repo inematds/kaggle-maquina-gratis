@@ -48,6 +48,14 @@ Disco: cerca de 20 GB guardados em `/kaggle/working` (o que não for salvo some 
 - **Playbook (construir do zero):** ainda não existe `PLAYBOOK.md`. Faltaria só se alguém quisesse montar o medidor do zero; hoje o `verifica.py` já é o passo a passo. **Falta.**
 - **Kit (repo funcional):** este repositório, com o pedido, o medidor, o exemplo e os testes.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você só precisa ter uma IA de conversa, e o pedido gasta o limite do plano que você já usa. O Kaggle tem uso grátis, com cota por semana para GPU e TPU. O kit não faz nenhuma cobrança por uso.
+
+- **🧠 IA:** Lê a sua tarefa, diz se cabe no Kaggle grátis, em qual máquina e com quais limites. Gasta o limite do plano da sua IA.
+- **⚙️ Programa, sem IA:** O medidor mostra memória, núcleos, disco e placas de vídeo. Usa só Python, sem internet e sem gastar IA.
+- **🔌 Serviço externo:** O kit não chama nenhuma API. Você usa o site do Kaggle, grátis e com cota: cerca de 30 h de GPU e 20 h de TPU por semana (fontes secundárias, 10/12/2026).
+
 ## O que vem no kit
 
 Este kit serve para você saber se a sua tarefa pesada cabe no Kaggle grátis, em qual máquina, e medir o que a sua sessão tem antes de confiar nos números. Para isso, você recebe:
